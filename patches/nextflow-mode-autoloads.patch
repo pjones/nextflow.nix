@@ -1,0 +1,20 @@
+diff --git i/nextflow-ts-mode.el w/nextflow-ts-mode.el
+index 547d8c8..5d01977 100644
+--- i/nextflow-ts-mode.el
++++ w/nextflow-ts-mode.el
+@@ -48,7 +48,6 @@ defcustom nextflow-ts-indent-offset
+ 
+ ;;; Grammar source
+ 
+-;;;###autoload
+ (add-to-list 'treesit-language-source-alist
+              '(nextflow "https://github.com/nextflow-io/tree-sitter-nextflow"))
+ 
+@@ -322,7 +321,6 @@ define-derived-mode nextflow-ts-mode
+ 
+     (treesit-major-mode-setup)))
+ 
+-;;;###autoload
+ (when (treesit-ready-p 'nextflow t)
+   (add-to-list 'major-mode-remap-alist
+                '(nextflow-mode . nextflow-ts-mode)))
