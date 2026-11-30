@@ -25,6 +25,10 @@
           emacsPackages.groovy-mode
         ];
 
+        patches = [
+          ../patches/nextflow-mode-autoloads.patch
+        ];
+
         meta = {
           description = "Emacs major mode for Nextflow";
 
